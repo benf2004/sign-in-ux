@@ -1,6 +1,6 @@
 ---
 name: sign-in-ux
-description: Design, implement or review user-facing login and signup flows. Use for step-by-step authentication, social sign-in, account linking, passkey setup and management, verification or recovery. Skip backend-only authentication work.
+description: Design, implement or review user-facing login and signup flows. Use for sign-in UX pre-launch checks, step-by-step authentication, social sign-in, account linking, passkey setup and management, verification or recovery. Skip backend-only authentication work.
 ---
 
 # Sign-in UX
@@ -40,5 +40,7 @@ For signup, keep code entry or the link handoff within step 1. If a code or link
 - Keep secrets out of logs and persistent UI state. Resume the validated destination only when the service confirms sign-in and all required checks are complete.
 
 ## Verify the experience
+
+For a pre-launch review or before calling an authentication flow launch-ready, work through the [pre-launch checklist](references/pre-launch-checklist.md). Record evidence, gaps and a readiness recommendation. For a focused change, run the checks that cover the affected paths.
 
 Exercise the applicable paths with fixtures or a test provider. Try a typo, Back, duplicate submission, cancellation, retry and success. Check keyboard focus, autofill, paste and a narrow screen. Report what you verified and which behaviors still need a real device or provider.
