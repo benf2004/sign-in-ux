@@ -22,11 +22,13 @@ Choose steps that reflect a decision, a verification or a useful grouping of fie
 
 | Situation | First task | What follows |
 | --- | --- | --- |
-| Password sign-in | Enter email, then “Continue” | Show the address with “Change”, the password field, “Forgot password?” and “Sign in”. Show verification only if challenged. |
-| Signup with email verification before a password | Enter email and choose “Send code” | Confirm the code, then show the verified address and password requirements with “Create account”. |
+| Password sign-in | Show email and password together with “Forgot password?” and one “Sign in” button. | Submit both fields once. Ask for additional verification only if the service requires it. |
+| Email and password signup | **Step 1 of 2 · Verify email.** Enter the address and verify it by code or link. Offer “Change email”. | **Step 2 of 2 · Create password.** Once the service confirms verification, show the verified address, password field, requirements and “Create account”. |
 | Email link | Explain whether opening it creates an account. Offer “Send link”. | Show where to look, how to change the address and how to request a fresh link if it expires. Preserve the destination across the handoff. |
 
-If the API expects email and password together, validate email format locally, reveal the password and submit both once. Avoid an account lookup just to drive a transition. Explain format errors precisely and keep [credential errors](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#authentication-and-error-messages) neutral.
+For sign-in, use a separate email screen only when the address determines the required method, such as routing a work domain to single sign-on. Avoid an account lookup just to drive a transition. Explain format errors precisely and keep [credential errors](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#authentication-and-error-messages) neutral.
+
+For signup, keep code entry or the link handoff within step 1. If a code or link is invalid or expired, stay on that step and offer a retry or resend. Changing the address at either step clears the password and resets verification. Verify the new address before continuing.
 
 ## Keep each step usable
 
