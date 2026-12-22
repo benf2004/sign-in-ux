@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sign-in UX"
+  short_description: "Build sign-in and signup flows one step at a time"
+  default_prompt: "Use $sign-in-ux to turn this authentication form into a guided flow that works with our existing sign-in methods."
